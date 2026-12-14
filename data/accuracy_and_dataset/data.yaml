@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['Angular Leafspot', 'Anthracnose Fruit Rot', 'Blossom Blight', 'Gray Mold', 'Leaf Spot', 'Powdery Mildew Fruit', 'Powdery Mildew Leaf']
+
+roboflow:
+  workspace: capstone-ta
+  project: strawberry-disease-detection-dataset-utogk
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/capstone-ta/strawberry-disease-detection-dataset-utogk/dataset/5

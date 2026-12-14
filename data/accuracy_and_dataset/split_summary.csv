@@ -1,0 +1,4 @@
+split,unique_images,instances
+train,3440,7737
+valid,992,2283
+test,486,1122

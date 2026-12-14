@@ -1,0 +1,8 @@
+class_id,class_name,train_img,train_inst,valid_img,valid_inst,test_img,test_inst,total_img,total_inst
+0,Angular Leafspot,598,740,186,232,86,106,870,1078
+1,Anthracnose Fruit Rot,141,236,45,71,12,19,198,326
+2,Blossom Blight,289,416,83,117,46,67,418,600
+3,Gray Mold,686,873,178,217,88,106,952,1196
+4,Leaf Spot,798,2720,231,811,119,405,1148,3936
+5,Powdery Mildew Fruit,187,394,55,134,34,62,276,590
+6,Powdery Mildew Leaf,750,2358,214,701,102,357,1066,3416
